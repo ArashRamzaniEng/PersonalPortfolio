@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Arash Ramzani — Computer Engineering student exploring technology, programming, web development and artificial intelligence." />
+  <meta name="author" content="Arash Ramzani" />
+  <meta name="theme-color" content="#07111f" />
+  <title>Arash Ramzani | Personal Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="Assets/favicon/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="Style/Style.css" />
+</head>
+
+<body>
+  <!-- =========================================================
+       LOADING SCREEN
+       ========================================================= -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__panel">
+      <div class="loader__logo">AR</div>
+      <p class="loader__label">INITIALIZING PORTFOLIO</p>
+      <div class="loader__bar"><span id="loader-bar"></span></div>
+      <div class="loader__meta">
+        <span>SYSTEM READY</span>
+        <span id="loader-percent">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Decorative global background -->
+  <div class="ambient ambient--one"></div>
+  <div class="ambient ambient--two"></div>
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       NAVBAR
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Back to home">
+        <span class="brand__mark">AR</span>
+        <span class="brand__text">ARASH RAMZANI</span>
+      </a>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a class="nav__link active" href="#home">Home</a></li>
+        <li><a class="nav__link" href="#about">About</a></li>
+        <li><a class="nav__link" href="#journey">Journey</a></li>
+        <li><a class="nav__link" href="#skills">Skills</a></li>
+        <li><a class="nav__link" href="#projects">Projects</a></li>
+        <li><a class="nav__link" href="#certificates">Certificates</a></li>
+        <li><a class="nav__link" href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Switch theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <button class="icon-btn nav__menu-btn" id="menu-toggle" aria-label="Open menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO
+         ========================================================= -->
+    <section class="hero section" id="home">
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+
+      <div class="container hero__layout">
+        <div class="hero__content reveal">
+          <div class="eyebrow">
+            <span class="eyebrow__dot"></span>
+            COMPUTER ENGINEERING STUDENT
+          </div>
+
+          <p class="hero__hello">HELLO, I'M</p>
+          <h1 class="hero__title">
+            ARASH
+            <span>RAMZANI</span>
+          </h1>
+
+          <p class="hero__headline">
+            Exploring Technology.
+            <strong>Building What's Next.</strong>
+          </p>
+
+          <p class="hero__description">
+            I'm an 18-year-old Computer Engineering student at the University of Guilan, passionate about programming, web development and artificial intelligence. I learn by building projects and exploring new ideas to discover where I want to go next.
+          </p>
+
+          <div class="hero__facts">
+            <span><i class="fa-solid fa-location-dot"></i> Amlash, Gilan, Iran</span>
+            <span><i class="fa-solid fa-graduation-cap"></i> University of Guilan</span>
+            <span><i class="fa-solid fa-code"></i> Learning by building</span>
+          </div>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary magnetic" href="#projects">
+              Explore My Work
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a class="btn btn--ghost magnetic" href="assets/documents/Arash_Ramzani_CV.pdf" id="cv-link" download>
+              <i class="fa-solid fa-file-arrow-down"></i>
+              Download CV
+            </a>
+          </div>
+
+          <div class="socials" aria-label="Social links">
+                        <a class="social-link" href="https://github.com/ArashRamzaniEng" target="_blank" rel="noopener" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+              <span>GitHub</span>
+            </a>
+            <a class="social-link" href="https://instagram.com/arashramzani_7" target="_blank" rel="noopener" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+              <span>Instagram</span>
+            </a>
+            <a class="social-link" href="https://t.me/Blue_Man_7" target="_blank" rel="noopener" aria-label="Telegram">
+              <i class="fa-brands fa-telegram"></i>
+              <span>Telegram</span>
+            </a>
+            <a class="social-link" href="mailto:arash.ramzani.eng@gmail.com" aria-label="Email">
+              <i class="fa-solid fa-envelope"></i>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" data-delay="120">
+          <div class="profile-orbit profile-orbit--one"></div>
+          <div class="profile-orbit profile-orbit--two"></div>
+          <div class="profile-pulse"></div>
+
+          <div class="profile-shell">
+            <div class="profile-shell__ring"></div>
+            <img src="Assets/Images/arash-profile.jpg" alt="Professional portrait of Arash Ramzani" />
+          </div>
+
+          <div class="floating-chip floating-chip--one">
+            <i class="fa-solid fa-brain"></i>
+            <span>AI</span>
+          </div>
+
+          <div class="floating-chip floating-chip--two">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>CYBER</span>
+          </div>
+
+          <div class="floating-chip floating-chip--three">
+            <i class="fa-solid fa-code"></i>
+            <span>WEB</span>
+          </div>
+
+          <div class="status-card">
+            <span class="status-card__label">CURRENT STATUS</span>
+            <strong>Exploring & Building</strong>
+            <span class="status-card__line"><i></i> OPEN TO LEARNING</span>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#about">
+        <span>SCROLL TO EXPLORE</span>
+        <i class="fa-solid fa-arrow-down"></i>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         ABOUT
+         ========================================================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">01 / ABOUT</p>
+          <h2>Who <span>Am I?</span></h2>
+          <p>More than a title — this is where I am now and where I'm trying to go.</p>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-visual reveal">
+            <div class="portrait-frame">
+              <div class="portrait-frame__glow"></div>
+              <picture class="about-portrait-picture">
+                <source media="(max-width: 760px)" srcset="Assets/Images/arash-about-mobile.jpg" />
+                <img src="Assets/Images/arash-about-desktop.jpg" alt="Professional portrait of Arash Ramzani" />
+              </picture>
+              <div class="portrait-frame__tag">
+                <span>AR</span>
+                <small>COMPUTER ENGINEERING</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-copy reveal" data-delay="100">
+            <p class="mini-label">NICE TO MEET YOU.</p>
+            <h3>I like turning <span>ideas into things I can actually build.</span></h3>
+
+            <p>
+              I'm a Computer Engineering student who enjoys exploring how technology can turn ideas into real projects.
+              I've been building my foundation through programming and web development while exploring areas such as
+              artificial intelligence and intelligent systems. I'm still discovering the path I want to pursue,
+              but I'm always looking for opportunities to learn, build and grow.
+            </p>
+
+            <div class="about-info-grid">
+              <div class="about-info"><span>Name</span><strong>Arash Ramzani</strong></div>
+              <div class="about-info"><span>Age</span><strong>18</strong></div>
+              <div class="about-info"><span>Location</span><strong>Amlash, Gilan, Iran</strong></div>
+              <div class="about-info"><span>Major</span><strong>Computer Engineering</strong></div>
+              <div class="about-info"><span>University</span><strong>University of Guilan</strong></div>
+              <div class="about-info"><span>Status</span><strong>3rd Semester Student</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-cards">
+          <article class="glass-card reveal">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>Education</span>
+            <h3>Computer Engineering</h3>
+            <p>University of Guilan<br>Currently studying — Semester 3</p>
+          </article>
+
+          <article class="glass-card reveal" data-delay="70">
+            <i class="fa-solid fa-laptop-code"></i>
+            <span>Programming</span>
+            <h3>Python & C++</h3>
+            <p>Building a foundation in programming through exercises and small projects.</p>
+          </article>
+
+          <article class="glass-card reveal" data-delay="140">
+            <i class="fa-solid fa-globe"></i>
+            <span>Web Development</span>
+            <h3>HTML • CSS • JavaScript</h3>
+            <p>Creating responsive and interactive web experiences while developing my front-end skills.</p>
+          </article>
+
+          <article class="glass-card reveal" data-delay="210">
+            <i class="fa-solid fa-robot"></i>
+            <span>Exploring</span>
+            <h3>Artificial Intelligence • Intelligent Systems</h3>
+            <p>Exploring new technologies and ideas to discover the areas I want to pursue further.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         JOURNEY
+         ========================================================= -->
+    <section class="section section--soft" id="journey">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">02 / MY JOURNEY</p>
+          <h2>Learning. Exploring. <span>Growing.</span></h2>
+          <p>My path so far — from foundational programming to building real web projects.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-item__marker"><span>01</span></div>
+            <div class="timeline-item__content">
+              <span class="timeline-item__tag">SUMMER 2025</span>
+              <h3>Started Python</h3>
+              <p>Began learning Python through a summer course, then continued working with it during my first university semester.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-item__marker"><span>02</span></div>
+            <div class="timeline-item__content">
+              <span class="timeline-item__tag">FALL 2025</span>
+              <h3>Started Computer Engineering</h3>
+              <p>Began studying Computer Engineering at the University of Guilan.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-item__marker"><span>03</span></div>
+            <div class="timeline-item__content">
+              <span class="timeline-item__tag">WINTER 2025–26</span>
+              <h3>C++ & Digital Logic</h3>
+              <p>Started learning C++ and studying Digital Logic during my second semester, while working on programming exercises and engineering coursework.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-item__marker"><span>04</span></div>
+            <div class="timeline-item__content">
+              <span class="timeline-item__tag">SPRING 2026</span>
+              <h3>Entered Web Development</h3>
+              <p>Started learning HTML, CSS and JavaScript and exploring how modern websites are designed and built.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-item__marker"><span>05</span></div>
+            <div class="timeline-item__content">
+              <span class="timeline-item__tag">2026</span>
+              <h3>Started Building Web Projects</h3>
+              <p>Turned what I learned into projects such as Lunora Cafe, a Number Guessing Game and an Avengers: Endgame showcase page.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item timeline-item--current reveal">
+            <div class="timeline-item__marker"><span>NOW</span></div>
+            <div class="timeline-item__content">
+              <span class="timeline-item__tag">EXPLORING</span>
+              <h3>Exploring What's Next</h3>
+              <p>Continuing to build projects while exploring artificial intelligence, intelligent systems, cybersecurity and other areas of technology.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SKILLS
+         ========================================================= -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">03 / SKILLS</p>
+          <h2>What I <span>Work With.</span></h2>
+          <p>Hover or select a skill to see how I currently use it.</p>
+        </div>
+
+        <div class="skills-layout">
+          <div class="skills-list reveal" id="skills-list">
+            <button class="skill-row active" data-skill="html">
+              <span class="skill-row__index">01</span><strong>HTML</strong><span>Excellent</span><i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button class="skill-row" data-skill="css">
+              <span class="skill-row__index">02</span><strong>CSS</strong><span>Good</span><i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button class="skill-row" data-skill="javascript">
+              <span class="skill-row__index">03</span><strong>JavaScript</strong><span>Intermediate</span><i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button class="skill-row" data-skill="python">
+              <span class="skill-row__index">04</span><strong>Python</strong><span>Excellent</span><i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button class="skill-row" data-skill="cpp">
+              <span class="skill-row__index">05</span><strong>C++</strong><span>Good</span><i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+
+          <aside class="skill-panel reveal" data-delay="100" aria-live="polite">
+            <div class="skill-panel__accent"></div>
+            <p class="mini-label">SELECTED SKILL</p>
+            <div class="skill-panel__top">
+              <div>
+                <h3 id="skill-title">HTML</h3>
+                <p id="skill-category">Web Structure</p>
+              </div>
+              <span class="skill-panel__level" id="skill-level">Excellent</span>
+            </div>
+
+            <p class="skill-panel__description" id="skill-description">
+              I use HTML to build clean, semantic and organized page structures that are easy to style, maintain and make responsive.
+            </p>
+
+            <div class="skill-panel__bars" id="skill-bars" aria-label="Current skill level">
+              <span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span>
+            </div>
+
+            <div class="skill-panel__tags" id="skill-tags">
+              <span>Semantic HTML</span><span>Forms</span><span>Responsive Structure</span>
+            </div>
+          </aside>
+        </div>
+
+        <div class="skills-tools reveal" data-delay="140">
+          <div class="skills-tools__header">
+            <p class="mini-label">TOOLS</p>
+            <span>Currently using</span>
+          </div>
+          <div class="skills-tools__grid">
+            <div class="tool-chip">
+              <i class="fa-brands fa-github"></i>
+              <span><strong>GitHub</strong><small>Beginner</small><em>Learning to manage and share project repositories with GitHub.</em></span>
+            </div>
+            <div class="tool-chip">
+              <i class="fa-solid fa-code"></i>
+              <span><strong>VS Code</strong><small>Comfortable</small><em>Using VS Code to build, edit and manage web development projects.</em></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROJECTS
+         ========================================================= -->
+    <section class="section section--soft" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">04 / PROJECTS</p>
+          <h2>Things I've <span>Built.</span></h2>
+          <p>A growing collection of projects, experiments and coursework.</p>
+        </div>
+
+        <article class="featured-project reveal">
+          <div class="featured-project__media">
+            <img src="Assets/Images/lunora-preview.jpg" alt="Lunora Cafe project preview" />
+            <div class="featured-project__badge">FEATURED PROJECT · COMPLETED</div>
+          </div>
+
+          <div class="featured-project__content">
+            <p class="project-index">01 / FEATURED</p>
+            <h3>Lunora Cafe</h3>
+            <p>A modern and responsive café website designed with a warm, elegant visual style and interactive elements.</p>
+
+            <div class="tag-list">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive</span>
+            </div>
+
+            <div class="project-actions">
+              <a class="btn btn--primary" href="https://arashramzanieng.github.io/LunoraCafe/" target="_blank" rel="noopener">
+                View Project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <a class="btn btn--ghost" href="https://github.com/ArashRamzaniEng/LunoraCafe" target="_blank" rel="noopener">
+                GitHub <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-card__media project-card__media--contain">
+              <img src="Assets/Images/guessing-preview.jpg" alt="Number Guessing Game project preview" />
+              <span>02</span>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__tech">HTML • CSS • JavaScript</p>
+              <div class="project-card__title-row"><h3>Number Guessing Game</h3><span class="project-status">IN DEVELOPMENT</span></div>
+              <p>An interactive number guessing game built with HTML, CSS and JavaScript, featuring user input, game logic and instant feedback.</p>
+              <div class="project-card__links">
+                <a href="https://aramzani7.github.io/NumberGuessingGame/" class="text-link" target="_blank" rel="noopener">View Project <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="https://github.com/ArashRamzaniEng" class="text-link" target="_blank" rel="noopener">GitHub <i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-delay="60">
+            <div class="project-card__media">
+              <img src="Assets/Images/avengers-preview.jpg" alt="Avengers Endgame project preview" />
+              <span>03</span>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__tech">HTML • CSS</p>
+              <div class="project-card__title-row"><h3>Avengers: Endgame</h3><span class="project-status">IN DEVELOPMENT</span></div>
+              <p>A movie showcase webpage created with HTML and CSS, focusing on visual presentation, layout and responsive design.</p>
+              <div class="project-card__links">
+                <a href="https://aramzani7.github.io/AvengersEndgame/" class="text-link" target="_blank" rel="noopener">View Project <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="https://github.com/ArashRamzaniEng" class="text-link" target="_blank" rel="noopener">GitHub <i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-delay="120">
+            <div class="project-card__media project-card__media--contain">
+              <img src="Assets/Images/python-learning.svg" alt="Python learning project" />
+              <span>04</span>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__tech">Python</p>
+              <div class="project-card__title-row"><h3>Python Learning</h3><span class="project-status">LEARNING</span></div>
+              <p>Building programming fundamentals through Python exercises and small projects.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-delay="180">
+            <div class="project-card__media project-card__media--contain">
+              <img src="Assets/Images/cpp-learning.svg" alt="C++ learning project" />
+              <span>05</span>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__tech">C++</p>
+              <div class="project-card__title-row"><h3>C++ Learning</h3><span class="project-status">LEARNING</span></div>
+              <p>Practicing programming concepts through C++ exercises and small projects.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CERTIFICATES
+         ========================================================= -->
+    <section class="section" id="certificates">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">05 / CERTIFICATES</p>
+          <h2>Learning <span>Milestones.</span></h2>
+          <p>A collection of certificates and learning milestones from my journey so far.</p>
+        </div>
+
+        <div class="certificates-grid">
+          <article class="certificate-card reveal" data-certificate="icdl1">
+            <div class="certificate-card__icon"><i class="fa-solid fa-desktop"></i></div>
+            <div>
+              <span>CERTIFICATE</span>
+              <h3>ICDL – Grade 1</h3>
+              <p>Developing practical skills in essential computer applications and office software.</p>
+            </div>
+            <button class="certificate-btn" type="button">View <i class="fa-solid fa-arrow-right"></i></button>
+          </article>
+
+          <article class="certificate-card reveal" data-certificate="icdl2">
+            <div class="certificate-card__icon"><i class="fa-solid fa-computer"></i></div>
+            <div>
+              <span>CERTIFICATE</span>
+              <h3>ICDL – Grade 2</h3>
+              <p>Building fundamental computer skills and essential digital knowledge.</p>
+            </div>
+            <button class="certificate-btn" type="button">View <i class="fa-solid fa-arrow-right"></i></button>
+          </article>
+
+          <article class="certificate-card reveal" data-certificate="python">
+            <div class="certificate-card__icon"><i class="fa-brands fa-python"></i></div>
+            <div>
+              <span>CERTIFICATE</span>
+              <h3>Python Programming</h3>
+              <p>Learning Python programming fundamentals and applying them through practical exercises.</p>
+            </div>
+            <button class="certificate-btn" type="button">View <i class="fa-solid fa-arrow-right"></i></button>
+          </article>
+
+          <article class="certificate-card reveal" data-certificate="web-design">
+            <div class="certificate-card__icon"><i class="fa-solid fa-globe"></i></div>
+            <div>
+              <span>CERTIFICATE</span>
+              <h3>Basic Web Page Design</h3>
+              <p>Learning the fundamentals of designing and building web pages.</p>
+            </div>
+            <button class="certificate-btn" type="button">View <i class="fa-solid fa-arrow-right"></i></button>
+          </article>
+
+          <article class="certificate-card reveal" data-certificate="javascript">
+            <div class="certificate-card__icon"><i class="fa-brands fa-js"></i></div>
+            <div>
+              <span>CERTIFICATE</span>
+              <h3>JavaScript Programming</h3>
+              <p>Learning JavaScript programming fundamentals and building interactive web features.</p>
+            </div>
+            <button class="certificate-btn" type="button">View <i class="fa-solid fa-arrow-right"></i></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CURRENTLY LEARNING / EXPLORING
+         ========================================================= -->
+    <section class="section section--soft" id="exploring">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">06 / CURRENTLY EXPLORING</p>
+          <h2>What's <span>Next?</span></h2>
+          <p>I don't want to force a career label too early. I'm exploring the areas that genuinely interest me.</p>
+        </div>
+
+        <div class="explore-grid">
+          <article class="explore-card reveal">
+            <span class="explore-card__number">01</span>
+            <i class="fa-solid fa-brain"></i>
+            <h3>Artificial Intelligence</h3>
+            <p>Understanding intelligent systems, learning models and how AI can become useful in real applications.</p>
+          </article>
+
+          <article class="explore-card reveal" data-delay="70">
+            <span class="explore-card__number">02</span>
+            <i class="fa-solid fa-robot"></i>
+            <h3>Intelligent Assistants</h3>
+            <p>Especially interested in the idea of an all-purpose assistant that can help, advise and carry out tasks.</p>
+          </article>
+
+          <article class="explore-card reveal" data-delay="140">
+            <span class="explore-card__number">03</span>
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Cybersecurity</h3>
+            <p>Curious about how systems are attacked, how weaknesses are found and how they can be protected.</p>
+          </article>
+
+          <article class="explore-card reveal" data-delay="210">
+            <span class="explore-card__number">04</span>
+            <i class="fa-solid fa-globe"></i>
+            <h3>Web Development</h3>
+            <p>Continuing to improve visual design, responsiveness and JavaScript-driven interactions.</p>
+          </article>
+        </div>
+
+        <div class="currently-learning reveal">
+          <div>
+            <p class="mini-label">CURRENTLY LEARNING</p>
+            <h3>Still moving forward.</h3>
+          </div>
+          <div class="learning-marquee" aria-label="Currently learning topics">
+            <span>JavaScript</span><i></i>
+            <span>Responsive Design</span><i></i>
+            <span>Modern UI</span><i></i>
+            <span>AI Concepts</span><i></i>
+            <span>Project Building</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         INTERESTS
+         ========================================================= -->
+    <section class="section" id="interests">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">07 / INTERESTS</p>
+          <h2>Things That <span>Pull Me In.</span></h2>
+          <p>Not all of these are career choices — some are simply technologies I enjoy exploring.</p>
+        </div>
+
+        <div class="interests-cloud reveal">
+          <span><i class="fa-solid fa-brain"></i> Artificial Intelligence</span>
+          <span><i class="fa-solid fa-robot"></i> Intelligent Assistants</span>
+          <span><i class="fa-solid fa-code"></i> Programming &amp; Problem Solving</span>
+          <span><i class="fa-solid fa-microchip"></i> Robotics &amp; Intelligent Systems</span>
+          <span><i class="fa-solid fa-shield-halved"></i> Cybersecurity</span>
+          <span><i class="fa-solid fa-lightbulb"></i> Technology &amp; Innovation</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         GOAL
+         ========================================================= -->
+    <section class="section section--compact" id="goal">
+      <div class="container">
+        <div class="goal-card reveal">
+          <div class="goal-card__grid" aria-hidden="true"></div>
+          <div>
+            <p class="section-kicker">08 / MY GOAL</p>
+            <h2>Keep learning. <span>Build something meaningful.</span></h2>
+            <p>
+              For now, I’m exploring AI development and working toward building intelligent systems that turn ideas into useful real-world solutions.
+            </p>
+          </div>
+          <div class="goal-card__icon"><i class="fa-solid fa-arrow-up-right-dots"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT
+         ========================================================= -->
+    <section class="section section--soft" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">09 / CONTACT</p>
+          <h2>Let's <span>Connect.</span></h2>
+          <p>Have a question, an idea, or just want to connect? Feel free to reach out.</p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-links reveal">
+                        <a href="https://github.com/ArashRamzaniEng" target="_blank" rel="noopener">
+              <span class="contact-links__icon"><i class="fa-brands fa-github"></i></span>
+              <span><small>GITHUB</small><strong>Visit my GitHub</strong></span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+            <a href="https://instagram.com/arashramzani_7" target="_blank" rel="noopener">
+              <span class="contact-links__icon"><i class="fa-brands fa-instagram"></i></span>
+              <span><small>INSTAGRAM</small><strong>Follow me</strong></span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+            <a href="https://t.me/Blue_Man_7" target="_blank" rel="noopener">
+              <span class="contact-links__icon"><i class="fa-brands fa-telegram"></i></span>
+              <span><small>TELEGRAM</small><strong>Message me</strong></span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+            <a href="mailto:arash.ramzani.eng@gmail.com">
+              <span class="contact-links__icon"><i class="fa-solid fa-envelope"></i></span>
+              <span><small>EMAIL</small><strong>Send me an email</strong></span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form">
+            <div class="form-field">
+              <label for="name">YOUR NAME</label>
+              <input id="name" name="name" type="text" placeholder="Enter your name" required />
+            </div>
+
+            <div class="form-field">
+              <label for="email">YOUR EMAIL</label>
+              <input id="email" name="email" type="email" placeholder="Enter your email" required />
+            </div>
+
+            <div class="form-field">
+              <label for="message">YOUR MESSAGE</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+            </div>
+
+            <button class="btn btn--primary" type="submit">
+              Send Message <i class="fa-solid fa-paper-plane"></i>
+            </button>
+
+            <p class="form-note" id="form-note">
+              This form is currently a portfolio demo. For direct contact, please use one of the contact links.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container footer__layout">
+      <div>
+        <a class="brand footer__brand" href="#home">
+          <span class="brand__mark">AR</span>
+          <span class="brand__text">ARASH RAMZANI</span>
+        </a>
+        <p>Exploring Technology. Building What's Next.</p>
+      </div>
+
+      <div class="footer__socials">
+        <a href="https://github.com/ARamzani7" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://instagram.com/arashramzani_7" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://t.me/arashramzani_7" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+        <a href="mailto:arash66ramzani89pc@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© 2026 Arash Ramzani. All rights reserved.</p>
+      <a href="#home">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <!-- Certificate modal -->
+  <div class="modal" id="certificate-modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal__close" type="button" data-close-modal aria-label="Close certificate preview">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <p class="mini-label">CERTIFICATE PREVIEW</p>
+      <h3 id="modal-title">Certificate</h3>
+      <div class="modal__preview" id="modal-preview">
+        <i class="fa-solid fa-certificate"></i>
+        <p>Add the certificate image to <code>assets/certificates/</code> and update <code>script.js</code>.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="JS/Script.js"></script>
+</body>
+</html>
+

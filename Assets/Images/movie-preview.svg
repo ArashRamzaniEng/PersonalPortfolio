@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810">
+      <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#070b14"/>
+          <stop offset="0.55" stop-color="#0d1220"/>
+          <stop offset="1" stop-color="#17112c"/>
+        </linearGradient>
+        <filter id="glow"><feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <rect width="1440" height="810" fill="url(#bg)"/>
+      <circle cx="1200" cy="90" r="190" fill="#2f80ff" opacity=".08" filter="url(#glow)"/>
+      <circle cx="160" cy="700" r="220" fill="#7c5cff" opacity=".07" filter="url(#glow)"/>
+      <text x="100" y="95" font-family="Arial" font-size="22" letter-spacing="4" fill="#7faeff">PROJECT PREVIEW</text>
+      <text x="100" y="145" font-family="Arial" font-size="42" font-weight="700" fill="#f4f7ff">Avengers: Endgame</text>
+      <text x="100" y="180" font-family="Arial" font-size="20" fill="#9eabc1">Movie showcase page • HTML • CSS</text>
+      
+        <rect x="120" y="155" width="1200" height="520" rx="30" fill="#0a0b12"/>
+        <rect x="120" y="155" width="1200" height="520" rx="30" fill="none" stroke="#7c5cff" stroke-width="3"/>
+        <circle cx="240" cy="415" r="145" fill="#1c1d2b"/>
+        <circle cx="240" cy="415" r="122" fill="#2a2b3d"/>
+        <text x="240" y="400" text-anchor="middle" font-family="Arial" font-size="22" fill="#bfc7db">AVENGERS</text>
+        <text x="240" y="435" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#ffffff">ENDGAME</text>
+        <rect x="475" y="275" width="680" height="18" rx="9" fill="#ffffff" opacity=".18"/>
+        <rect x="475" y="330" width="540" height="14" rx="7" fill="#ffffff" opacity=".12"/>
+        <rect x="475" y="410" width="210" height="54" rx="27" fill="#7c5cff"/>
+        <text x="580" y="445" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="white">EXPLORE</text>
+        <rect x="715" y="410" width="210" height="54" rx="27" fill="none" stroke="#ffffff" stroke-opacity=".3" stroke-width="2"/>
+        <text x="820" y="445" text-anchor="middle" font-family="Arial" font-size="23" fill="#ffffff">MORE</text>
+        
+      <text x="100" y="755" font-family="Arial" font-size="18" fill="#71819b">ARASH RAMZANI • PERSONAL PORTFOLIO</text>
+    </svg>
